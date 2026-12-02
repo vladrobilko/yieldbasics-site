@@ -1,62 +1,57 @@
 {
-  "generatedAt": "2026-12-01T11:48:14.030Z",
+  "generatedAt": "2026-12-02T18:13:56.171Z",
   "sources": {
     "binance": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 55
     },
     "bybit": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 30
     },
     "okx": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 20
     },
     "gate": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 42
     },
     "kucoin": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
-      "offers": 78
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
+      "offers": 79
     },
     "mexc": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 15
     },
     "coinw": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 37
     },
     "aave": {
       "status": "ok",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "updatedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 9
-    },
-    "weex": {
-      "status": "manual",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
-      "offers": 15
     },
     "telegram-wallet": {
       "status": "manual",
-      "checkedAt": "2026-12-01T11:48:14.030Z",
+      "checkedAt": "2026-12-02T18:13:56.171Z",
       "offers": 5
     }
   },
@@ -66,12 +61,12 @@
       "asset": "AVAX",
       "product": "Supply",
       "termDays": 0,
-      "rate": 0.84,
+      "rate": 0.83,
       "type": "APY",
       "note": "WAVAX on Avalanche",
       "id": "aave-avax-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
@@ -83,43 +78,43 @@
       "note": "WBTC on Arbitrum",
       "id": "aave-btc-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "ETH",
       "product": "Supply",
       "termDays": 0,
-      "rate": 1.28,
+      "rate": 1.29,
       "type": "APY",
       "note": "WETH on Base",
       "id": "aave-eth-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "EURC",
       "product": "Supply",
       "termDays": 0,
-      "rate": 2.36,
+      "rate": 2.41,
       "type": "APY",
       "note": "EURC on Ethereum",
       "id": "aave-eurc-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "GHO",
       "product": "Supply",
       "termDays": 0,
-      "rate": 1.94,
+      "rate": 1.95,
       "type": "APY",
       "note": "GHO on Ethereum (Prime Instance)",
       "id": "aave-gho-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
@@ -131,54 +126,54 @@
       "note": "LINK on Ethereum",
       "id": "aave-link-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "USDC",
       "product": "Supply",
       "termDays": 0,
-      "rate": 4.29,
+      "rate": 4.99,
       "type": "APY",
       "note": "USDC on Arbitrum",
       "id": "aave-usdc-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "USDe",
       "product": "Supply",
       "termDays": 0,
-      "rate": 0.88,
+      "rate": 0.89,
       "type": "APY",
-      "note": "USDE on Monad, incl. 0.88% rewards",
+      "note": "USDE on Monad, incl. 0.89% rewards",
       "id": "aave-usde-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "aave",
       "asset": "USDT",
       "product": "Supply",
       "termDays": 0,
-      "rate": 3,
+      "rate": 3.19,
       "type": "APY",
       "note": "USDT on Ethereum",
       "id": "aave-usdt-supply-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "ADA",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.14,
+      "rate": 0.13,
       "type": "APR",
       "id": "binance-ada-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -189,7 +184,7 @@
       "type": "APR",
       "id": "binance-ada-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -200,18 +195,18 @@
       "type": "APR",
       "id": "binance-ada-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "AVAX",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.2,
+      "rate": 0.21,
       "type": "APR",
       "id": "binance-avax-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -222,7 +217,7 @@
       "type": "APR",
       "id": "binance-avax-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -233,7 +228,7 @@
       "type": "APR",
       "id": "binance-avax-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -256,7 +251,7 @@
       ],
       "id": "binance-bnb-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -267,7 +262,7 @@
       "type": "APR",
       "id": "binance-bnb-simple-earn-locked-120d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -278,7 +273,7 @@
       "type": "APR",
       "id": "binance-bnb-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -289,7 +284,7 @@
       "type": "APR",
       "id": "binance-bnb-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -312,7 +307,7 @@
       ],
       "id": "binance-btc-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -323,18 +318,18 @@
       "type": "APR",
       "id": "binance-doge-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "DOT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.14,
+      "rate": 0.12,
       "type": "APR",
       "id": "binance-dot-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -345,7 +340,7 @@
       "type": "APR",
       "id": "binance-dot-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -356,42 +351,42 @@
       "type": "APR",
       "id": "binance-dot-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "ETH",
       "product": "ETH Staking",
       "termDays": 0,
-      "rate": 2.19,
+      "rate": 2.17,
       "type": "APR",
       "note": "Staked as WBETH",
       "id": "binance-eth-eth-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "ETH",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 1.12,
+      "rate": 1.11,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 0.2,
-          "rate": 1.12
+          "rate": 1.11
         },
         {
           "min": 0.2,
           "max": null,
-          "rate": 1.02
+          "rate": 1.01
         }
       ],
       "id": "binance-eth-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -402,7 +397,7 @@
       "type": "APR",
       "id": "binance-eth-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -413,7 +408,7 @@
       "type": "APR",
       "id": "binance-eth-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -424,7 +419,7 @@
       "type": "APR",
       "id": "binance-gram-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -435,7 +430,7 @@
       "type": "APR",
       "id": "binance-gram-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -446,18 +441,18 @@
       "type": "APR",
       "id": "binance-gram-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "HYPE",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.12,
+      "rate": 0.11,
       "type": "APR",
       "id": "binance-hype-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -468,7 +463,7 @@
       "type": "APR",
       "id": "binance-hype-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -479,7 +474,7 @@
       "type": "APR",
       "id": "binance-hype-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -490,29 +485,29 @@
       "type": "APR",
       "id": "binance-link-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "LTC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.18,
+      "rate": 0.19,
       "type": "APR",
       "id": "binance-ltc-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "NEAR",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.25,
+      "rate": 0.23,
       "type": "APR",
       "id": "binance-near-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -523,7 +518,7 @@
       "type": "APR",
       "id": "binance-near-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -534,18 +529,18 @@
       "type": "APR",
       "id": "binance-near-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "POL",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 1.06,
+      "rate": 1.07,
       "type": "APR",
       "id": "binance-pol-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -556,7 +551,7 @@
       "type": "APR",
       "id": "binance-pol-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -567,18 +562,18 @@
       "type": "APR",
       "id": "binance-pol-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "SOL",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 2.36,
+      "rate": 2.25,
       "type": "APR",
       "id": "binance-sol-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -589,7 +584,7 @@
       "type": "APR",
       "id": "binance-sol-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -600,30 +595,30 @@
       "type": "APR",
       "id": "binance-sol-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "SOL",
       "product": "SOL Staking",
       "termDays": 0,
-      "rate": 4.6,
+      "rate": 4.84,
       "type": "APR",
       "note": "Staked as BNSOL",
       "id": "binance-sol-sol-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "SUI",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.02,
+      "rate": 0.03,
       "type": "APR",
       "id": "binance-sui-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -634,7 +629,7 @@
       "type": "APR",
       "id": "binance-sui-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -645,18 +640,18 @@
       "type": "APR",
       "id": "binance-sui-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "TRX",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 3.26,
+      "rate": 3.03,
       "type": "APR",
       "id": "binance-trx-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -667,7 +662,7 @@
       "type": "APR",
       "id": "binance-trx-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -678,7 +673,7 @@
       "type": "APR",
       "id": "binance-trx-simple-earn-locked-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -690,30 +685,30 @@
       "note": "Held as RWUSD",
       "id": "binance-usdc-rwusd-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "USDC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 5.83,
+      "rate": 5.89,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 5000,
-          "rate": 5.83
+          "rate": 5.89
         },
         {
           "min": 5000,
           "max": null,
-          "rate": 2.83
+          "rate": 2.89
         }
       ],
       "id": "binance-usdc-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -724,7 +719,7 @@
       "type": "APR",
       "id": "binance-usds-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -735,7 +730,7 @@
       "type": "APR",
       "id": "binance-usds-simple-earn-locked-15d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -746,7 +741,7 @@
       "type": "APR",
       "id": "binance-usds-simple-earn-locked-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -757,31 +752,31 @@
       "type": "APR",
       "id": "binance-usds-simple-earn-locked-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "USDT",
       "product": "BFUSD",
       "termDays": 0,
-      "rate": 3.28,
+      "rate": 3.41,
       "type": "APR",
       "note": "Held as BFUSD, usable as futures margin",
       "id": "binance-usdt-bfusd-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "USDT",
       "product": "Fixed Loan Supply",
-      "termDays": 90,
-      "rate": 3.3,
+      "termDays": 180,
+      "rate": 3.57,
       "type": "APR",
       "note": "Lent at a fixed rate",
-      "id": "binance-usdt-fixed-loan-supply-90d",
+      "id": "binance-usdt-fixed-loan-supply-180d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
@@ -793,63 +788,63 @@
       "note": "Held as RWUSD",
       "id": "binance-usdt-rwusd-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "USDT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 5.03,
+      "rate": 5.02,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 800,
-          "rate": 5.03
+          "rate": 5.02
         },
         {
           "min": 800,
           "max": null,
-          "rate": 2.03
+          "rate": 2.02
         }
       ],
       "id": "binance-usdt-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "XAUT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.21,
+      "rate": 0.18,
       "type": "APR",
       "id": "binance-xaut-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "binance",
       "asset": "XRP",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.02,
+      "rate": 0.03,
       "type": "APR",
       "id": "binance-xrp-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "ADA",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 0.77,
+      "rate": 0.76,
       "type": "APR",
       "id": "bybit-ada-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -860,18 +855,18 @@
       "type": "APR",
       "id": "bybit-ada-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "AVAX",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 2.91,
+      "rate": 2.21,
       "type": "APR",
       "id": "bybit-avax-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -882,7 +877,7 @@
       "type": "APR",
       "id": "bybit-bnb-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -905,7 +900,7 @@
       ],
       "id": "bybit-btc-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -916,18 +911,18 @@
       "type": "APR",
       "id": "bybit-btc-on-chain-earn-45d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "DOGE",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 1.48,
+      "rate": 1.41,
       "type": "APR",
       "id": "bybit-doge-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -938,18 +933,18 @@
       "type": "APR",
       "id": "bybit-dot-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "DOT",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 2.88,
+      "rate": 2.93,
       "type": "APR",
       "id": "bybit-dot-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -960,41 +955,41 @@
       "type": "APR",
       "id": "bybit-eth-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "ETH",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 2.21,
+      "rate": 2.2,
       "type": "APR",
       "note": "Staked as STETH",
       "id": "bybit-eth-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "GRAM",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 1.29,
+      "rate": 1.31,
       "type": "APR",
       "id": "bybit-gram-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "GRAM",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 14.84,
+      "rate": 14.91,
       "type": "APR",
       "id": "bybit-gram-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1005,7 +1000,7 @@
       "type": "APR",
       "id": "bybit-hype-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1016,7 +1011,7 @@
       "type": "APR",
       "id": "bybit-hype-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1027,18 +1022,18 @@
       "type": "APR",
       "id": "bybit-link-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "LTC",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 0.98,
+      "rate": 0.8,
       "type": "APR",
       "id": "bybit-ltc-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1049,7 +1044,7 @@
       "type": "APR",
       "id": "bybit-near-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1060,7 +1055,7 @@
       "type": "APR",
       "id": "bybit-near-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1071,30 +1066,30 @@
       "type": "APR",
       "id": "bybit-sol-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "SOL",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 6.61,
+      "rate": 5.05,
       "type": "APR",
       "note": "Staked as BBSOL",
       "id": "bybit-sol-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "SUI",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 1.25,
+      "rate": 0.73,
       "type": "APR",
       "id": "bybit-sui-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1105,18 +1100,18 @@
       "type": "APR",
       "id": "bybit-sui-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "TRX",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 4.1,
+      "rate": 3.91,
       "type": "APR",
       "id": "bybit-trx-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1134,34 +1129,34 @@
       "asset": "USDC",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 4.97,
+      "rate": 4.99,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 100,
-          "rate": 4.97
+          "rate": 4.99
         },
         {
           "min": 100,
           "max": null,
-          "rate": 1.97
+          "rate": 1.99
         }
       ],
       "id": "bybit-usdc-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "USDC",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 7.72,
+      "rate": 7.46,
       "type": "APR",
       "id": "bybit-usdc-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1214,34 +1209,34 @@
       "asset": "USDT",
       "product": "Flexible Savings",
       "termDays": 0,
-      "rate": 6.82,
+      "rate": 6.85,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 100,
-          "rate": 6.82
+          "rate": 6.85
         },
         {
           "min": 100,
           "max": null,
-          "rate": 1.82
+          "rate": 1.85
         }
       ],
       "id": "bybit-usdt-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
       "asset": "USDT",
       "product": "On-chain Earn",
       "termDays": 0,
-      "rate": 6.52,
+      "rate": 6.33,
       "type": "APR",
       "id": "bybit-usdt-on-chain-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1275,7 +1270,7 @@
       ],
       "id": "bybit-xaut-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "bybit",
@@ -1297,7 +1292,7 @@
       "type": "APR",
       "id": "bybit-xrp-flexible-savings-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1310,7 +1305,7 @@
       "maxAmount": 600,
       "id": "coinw-ada-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1333,7 +1328,7 @@
       ],
       "id": "coinw-ada-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1346,7 +1341,7 @@
       "maxAmount": 20,
       "id": "coinw-avax-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1369,7 +1364,7 @@
       ],
       "id": "coinw-avax-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1394,7 +1389,7 @@
       "maxAmount": 1.8,
       "id": "coinw-bnb-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1417,31 +1412,31 @@
       ],
       "id": "coinw-bnb-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
       "asset": "BTC",
       "product": "Fixed Savings",
       "termDays": 180,
-      "rate": 15.1,
+      "rate": 15.55,
       "type": "APR",
-      "note": "15.09% of it paid in CWC",
+      "note": "15.54% of it paid in CWC",
       "id": "coinw-btc-fixed-savings-180d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
       "asset": "BTC",
       "product": "Fixed Savings",
       "termDays": 365,
-      "rate": 20.83,
+      "rate": 21.45,
       "type": "APR",
-      "note": "20.82% of it paid in CWC",
+      "note": "21.44% of it paid in CWC",
       "id": "coinw-btc-fixed-savings-365d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1466,31 +1461,31 @@
       "maxAmount": 0.02,
       "id": "coinw-btc-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
       "asset": "BTC",
       "product": "Fixed Savings",
       "termDays": 60,
-      "rate": 10.98,
+      "rate": 11.31,
       "type": "APR",
-      "note": "10.97% of it paid in CWC",
+      "note": "11.3% of it paid in CWC",
       "id": "coinw-btc-fixed-savings-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
       "asset": "BTC",
       "product": "Fixed Savings",
       "termDays": 7,
-      "rate": 8.1,
+      "rate": 8.34,
       "type": "APR",
-      "note": "8.09% of it paid in CWC",
+      "note": "8.33% of it paid in CWC",
       "id": "coinw-btc-fixed-savings-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1513,7 +1508,7 @@
       ],
       "id": "coinw-btc-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1538,7 +1533,7 @@
       "maxAmount": 12000,
       "id": "coinw-doge-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1561,7 +1556,7 @@
       ],
       "id": "coinw-doge-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1584,7 +1579,7 @@
       ],
       "id": "coinw-dot-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1609,7 +1604,7 @@
       "maxAmount": 0.5,
       "id": "coinw-eth-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1637,7 +1632,7 @@
       ],
       "id": "coinw-eth-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1660,7 +1655,7 @@
       ],
       "id": "coinw-hype-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1671,7 +1666,7 @@
       "type": "APR",
       "id": "coinw-link-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1694,7 +1689,7 @@
       ],
       "id": "coinw-ltc-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1705,7 +1700,7 @@
       "type": "APR",
       "id": "coinw-near-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1728,7 +1723,7 @@
       ],
       "id": "coinw-pol-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1753,7 +1748,7 @@
       "maxAmount": 12,
       "id": "coinw-sol-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1776,7 +1771,7 @@
       ],
       "id": "coinw-sol-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1789,7 +1784,7 @@
       "maxAmount": 150,
       "id": "coinw-sui-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1812,7 +1807,7 @@
       ],
       "id": "coinw-sui-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1837,7 +1832,7 @@
       "maxAmount": 5500,
       "id": "coinw-trx-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1860,7 +1855,7 @@
       ],
       "id": "coinw-trx-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1885,7 +1880,7 @@
       "maxAmount": 1500,
       "id": "coinw-usdc-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1908,7 +1903,7 @@
       ],
       "id": "coinw-usdc-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1919,7 +1914,7 @@
       "type": "APR",
       "id": "coinw-usdt-fixed-savings-180d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1932,7 +1927,7 @@
       "maxAmount": 100,
       "id": "coinw-usdt-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1943,7 +1938,7 @@
       "type": "APR",
       "id": "coinw-usdt-fixed-savings-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1966,7 +1961,7 @@
       ],
       "id": "coinw-usdt-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1977,7 +1972,7 @@
       "type": "APR",
       "id": "coinw-xaut-fixed-savings-180d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -1990,7 +1985,7 @@
       "maxAmount": 120,
       "id": "coinw-xrp-fixed-savings-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "coinw",
@@ -2013,18 +2008,18 @@
       ],
       "id": "coinw-xrp-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "ADA",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.1,
+      "rate": 0.11,
       "type": "APR",
       "id": "gate-ada-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2035,7 +2030,7 @@
       "type": "APR",
       "id": "gate-avax-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2046,7 +2041,7 @@
       "type": "APR",
       "id": "gate-avax-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2057,7 +2052,7 @@
       "type": "APR",
       "id": "gate-avax-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2068,18 +2063,18 @@
       "type": "APR",
       "id": "gate-avax-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "BNB",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.1,
+      "rate": 0.11,
       "type": "APR",
       "id": "gate-bnb-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2090,7 +2085,7 @@
       "type": "APR",
       "id": "gate-btc-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2101,7 +2096,7 @@
       "type": "APR",
       "id": "gate-btc-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2112,7 +2107,7 @@
       "type": "APR",
       "id": "gate-btc-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2143,33 +2138,33 @@
       "asset": "DOGE",
       "product": "Fixed Earn",
       "termDays": 14,
-      "rate": 0.02,
+      "rate": 0.01,
       "type": "APR",
       "id": "gate-doge-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "DOGE",
       "product": "Fixed Earn",
       "termDays": 30,
-      "rate": 0.02,
+      "rate": 0.01,
       "type": "APR",
       "id": "gate-doge-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "DOGE",
       "product": "Fixed Earn",
       "termDays": 7,
-      "rate": 0.02,
+      "rate": 0.01,
       "type": "APR",
       "id": "gate-doge-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2180,29 +2175,29 @@
       "type": "APR",
       "id": "gate-doge-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "DOT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.24,
+      "rate": 0.11,
       "type": "APR",
       "id": "gate-dot-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "ETH",
       "product": "Fixed Earn",
       "termDays": 14,
-      "rate": 1.8,
+      "rate": 1.81,
       "type": "APR",
       "id": "gate-eth-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2213,18 +2208,18 @@
       "type": "APR",
       "id": "gate-eth-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "ETH",
       "product": "Fixed Earn",
       "termDays": 7,
-      "rate": 1.83,
+      "rate": 1.85,
       "type": "APR",
       "id": "gate-eth-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2259,7 +2254,7 @@
       "type": "APR",
       "id": "gate-gram-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2270,7 +2265,7 @@
       "type": "APR",
       "id": "gate-hype-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2281,7 +2276,7 @@
       "type": "APR",
       "id": "gate-link-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2292,7 +2287,7 @@
       "type": "APR",
       "id": "gate-link-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2303,7 +2298,7 @@
       "type": "APR",
       "id": "gate-link-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2314,40 +2309,40 @@
       "type": "APR",
       "id": "gate-link-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "LTC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.23,
+      "rate": 0.22,
       "type": "APR",
       "id": "gate-ltc-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "NEAR",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 1.82,
+      "rate": 0.97,
       "type": "APR",
       "id": "gate-near-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "POL",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.77,
+      "rate": 0.78,
       "type": "APR",
       "id": "gate-pol-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2358,7 +2353,7 @@
       "type": "APR",
       "id": "gate-sol-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2369,18 +2364,18 @@
       "type": "APR",
       "id": "gate-sui-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "TRX",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 14.91,
+      "rate": 1.32,
       "type": "APR",
       "id": "gate-trx-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2391,7 +2386,7 @@
       "type": "APR",
       "id": "gate-usdc-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2402,7 +2397,7 @@
       "type": "APR",
       "id": "gate-usde-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2413,7 +2408,7 @@
       "type": "APR",
       "id": "gate-usdt-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2424,7 +2419,7 @@
       "type": "APR",
       "id": "gate-usdt-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2437,7 +2432,7 @@
       "maxAmount": 500,
       "id": "gate-usdt-fixed-earn-3d-new-user",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2472,18 +2467,18 @@
       "type": "APR",
       "id": "gate-xaut-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "XRP",
       "product": "Fixed Earn",
       "termDays": 14,
-      "rate": 0.29,
+      "rate": 0.3,
       "type": "APR",
       "id": "gate-xrp-fixed-earn-14d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
@@ -2494,29 +2489,29 @@
       "type": "APR",
       "id": "gate-xrp-fixed-earn-30d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "XRP",
       "product": "Fixed Earn",
       "termDays": 7,
-      "rate": 0.29,
+      "rate": 0.3,
       "type": "APR",
       "id": "gate-xrp-fixed-earn-7d",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "gate",
       "asset": "XRP",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.29,
+      "rate": 0.3,
       "type": "APR",
       "id": "gate-xrp-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2527,7 +2522,7 @@
       "type": "APR",
       "id": "kucoin-ada-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2538,7 +2533,7 @@
       "type": "APR",
       "id": "kucoin-ada-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2549,7 +2544,7 @@
       "type": "APR",
       "id": "kucoin-ada-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2560,7 +2555,7 @@
       "type": "APR",
       "id": "kucoin-ada-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2571,7 +2566,7 @@
       "type": "APR",
       "id": "kucoin-ada-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2582,7 +2577,7 @@
       "type": "APR",
       "id": "kucoin-avax-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2593,7 +2588,7 @@
       "type": "APR",
       "id": "kucoin-avax-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2604,7 +2599,7 @@
       "type": "APR",
       "id": "kucoin-avax-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2615,7 +2610,7 @@
       "type": "APR",
       "id": "kucoin-avax-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2626,7 +2621,7 @@
       "type": "APR",
       "id": "kucoin-bnb-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2637,7 +2632,7 @@
       "type": "APR",
       "id": "kucoin-bnb-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2648,7 +2643,7 @@
       "type": "APR",
       "id": "kucoin-btc-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2659,7 +2654,7 @@
       "type": "APR",
       "id": "kucoin-btc-simple-earn-365d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2672,7 +2667,7 @@
       "maxAmount": 0.002,
       "id": "kucoin-btc-simple-earn-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2683,7 +2678,7 @@
       "type": "APR",
       "id": "kucoin-btc-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2696,18 +2691,18 @@
       "maxAmount": 1,
       "id": "kucoin-btc-simple-earn-7d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
       "asset": "DOGE",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.08,
+      "rate": 0.09,
       "type": "APR",
       "id": "kucoin-doge-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2718,7 +2713,7 @@
       "type": "APR",
       "id": "kucoin-dot-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2729,7 +2724,7 @@
       "type": "APR",
       "id": "kucoin-dot-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2740,7 +2735,7 @@
       "type": "APR",
       "id": "kucoin-dot-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2751,7 +2746,7 @@
       "type": "APR",
       "id": "kucoin-dot-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2762,7 +2757,7 @@
       "type": "APR",
       "id": "kucoin-eth-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2773,7 +2768,7 @@
       "type": "APR",
       "id": "kucoin-eth-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2786,7 +2781,7 @@
       "maxAmount": 0.08,
       "id": "kucoin-eth-simple-earn-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2797,7 +2792,7 @@
       "type": "APR",
       "id": "kucoin-eth-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2808,7 +2803,7 @@
       "type": "APR",
       "id": "kucoin-eth-simple-earn-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2819,18 +2814,18 @@
       "type": "APR",
       "id": "kucoin-eth-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
       "asset": "ETH",
       "product": "Staking",
       "termDays": 0,
-      "rate": 2.07,
+      "rate": 2.13,
       "type": "APR",
       "id": "kucoin-eth-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2841,7 +2836,7 @@
       "type": "APR",
       "id": "kucoin-gram-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2852,7 +2847,7 @@
       "type": "APR",
       "id": "kucoin-gram-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2863,7 +2858,7 @@
       "type": "APR",
       "id": "kucoin-gram-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2874,7 +2869,7 @@
       "type": "APR",
       "id": "kucoin-gram-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2885,18 +2880,18 @@
       "type": "APR",
       "id": "kucoin-link-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
       "asset": "LTC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.05,
+      "rate": 0.06,
       "type": "APR",
       "id": "kucoin-ltc-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2907,7 +2902,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2918,7 +2913,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2929,7 +2924,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2940,7 +2935,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2951,7 +2946,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2962,7 +2957,7 @@
       "type": "APR",
       "id": "kucoin-near-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2973,7 +2968,7 @@
       "type": "APR",
       "id": "kucoin-near-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2984,7 +2979,7 @@
       "type": "APR",
       "id": "kucoin-pol-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -2995,7 +2990,7 @@
       "type": "APR",
       "id": "kucoin-pol-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3006,7 +3001,7 @@
       "type": "APR",
       "id": "kucoin-pol-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3017,7 +3012,7 @@
       "type": "APR",
       "id": "kucoin-pol-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3028,7 +3023,7 @@
       "type": "APR",
       "id": "kucoin-sol-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3039,7 +3034,7 @@
       "type": "APR",
       "id": "kucoin-sol-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3052,7 +3047,7 @@
       "maxAmount": 2,
       "id": "kucoin-sol-simple-earn-3d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3063,7 +3058,7 @@
       "type": "APR",
       "id": "kucoin-sol-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3074,7 +3069,7 @@
       "type": "APR",
       "id": "kucoin-sol-simple-earn-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3085,7 +3080,7 @@
       "type": "APR",
       "id": "kucoin-sol-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3096,7 +3091,7 @@
       "type": "APR",
       "id": "kucoin-sol-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3107,7 +3102,7 @@
       "type": "APR",
       "id": "kucoin-sui-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3118,7 +3113,7 @@
       "type": "APR",
       "id": "kucoin-sui-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3129,7 +3124,7 @@
       "type": "APR",
       "id": "kucoin-sui-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3140,7 +3135,7 @@
       "type": "APR",
       "id": "kucoin-sui-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3151,7 +3146,7 @@
       "type": "APR",
       "id": "kucoin-trx-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3162,7 +3157,7 @@
       "type": "APR",
       "id": "kucoin-trx-simple-earn-30d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3173,7 +3168,7 @@
       "type": "APR",
       "id": "kucoin-trx-simple-earn-60d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3184,7 +3179,7 @@
       "type": "APR",
       "id": "kucoin-trx-simple-earn-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3195,7 +3190,7 @@
       "type": "APR",
       "id": "kucoin-trx-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3206,7 +3201,7 @@
       "type": "APR",
       "id": "kucoin-trx-staking-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3218,7 +3213,7 @@
       "note": "Held as KCUSD",
       "id": "kucoin-usdc-kcusd-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3229,7 +3224,7 @@
       "type": "APR",
       "id": "kucoin-usdc-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3242,18 +3237,18 @@
       "maxAmount": 100,
       "id": "kucoin-usdc-simple-earn-2d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
       "asset": "USDC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.11,
+      "rate": 0.12,
       "type": "APR",
       "id": "kucoin-usdc-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3264,7 +3259,7 @@
       "type": "APR",
       "id": "kucoin-usde-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3276,7 +3271,7 @@
       "note": "Held as KCUSD",
       "id": "kucoin-usdt-kcusd-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3287,7 +3282,7 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-14d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3298,7 +3293,7 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-180d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3311,7 +3306,7 @@
       "maxAmount": 100,
       "id": "kucoin-usdt-simple-earn-2d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3324,7 +3319,7 @@
       "maxAmount": 100000,
       "id": "kucoin-usdt-simple-earn-30d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3335,7 +3330,7 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-35d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3346,7 +3341,7 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-365d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3357,7 +3352,7 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-7d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3370,7 +3365,7 @@
       "maxAmount": 100,
       "id": "kucoin-usdt-simple-earn-7d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
@@ -3381,18 +3376,29 @@
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-90d",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "kucoin",
       "asset": "USDT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.73,
+      "rate": 0.71,
       "type": "APR",
       "id": "kucoin-usdt-simple-earn-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
+    },
+    {
+      "platformId": "kucoin",
+      "asset": "XRP",
+      "product": "Simple Earn",
+      "termDays": 0,
+      "rate": 0.01,
+      "type": "APR",
+      "id": "kucoin-xrp-simple-earn-flexible",
+      "source": "web",
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3405,7 +3411,7 @@
       "maxAmount": 0.005,
       "id": "mexc-btc-fixed-savings-1d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3433,7 +3439,7 @@
       ],
       "id": "mexc-btc-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3456,7 +3462,7 @@
       ],
       "id": "mexc-doge-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3469,7 +3475,7 @@
       "maxAmount": 0.1,
       "id": "mexc-eth-fixed-savings-1d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3497,7 +3503,7 @@
       ],
       "id": "mexc-eth-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3520,7 +3526,7 @@
       ],
       "id": "mexc-hype-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3533,7 +3539,7 @@
       "maxAmount": 2,
       "id": "mexc-sol-fixed-savings-1d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3556,7 +3562,7 @@
       ],
       "id": "mexc-sol-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3579,7 +3585,7 @@
       ],
       "id": "mexc-sui-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3590,7 +3596,7 @@
       "type": "APR",
       "id": "mexc-trx-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3613,7 +3619,7 @@
       ],
       "id": "mexc-usdc-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3641,7 +3647,7 @@
       ],
       "id": "mexc-usdt-earn-plus-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3654,7 +3660,7 @@
       "maxAmount": 200,
       "id": "mexc-usdt-fixed-savings-2d-new-user",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3682,7 +3688,7 @@
       ],
       "id": "mexc-usdt-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "mexc",
@@ -3705,40 +3711,40 @@
       ],
       "id": "mexc-xrp-flexible-savings-flexible",
       "source": "web",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "ADA",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.39,
+      "rate": 0.36,
       "type": "APR",
       "id": "okx-ada-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "AVAX",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 1.05,
+      "rate": 1.17,
       "type": "APR",
       "id": "okx-avax-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "BNB",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.16,
+      "rate": 0.19,
       "type": "APR",
       "id": "okx-bnb-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3749,7 +3755,7 @@
       "type": "APR",
       "id": "okx-btc-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3770,33 +3776,33 @@
       "asset": "DOGE",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.01,
+      "rate": 0.02,
       "type": "APR",
       "id": "okx-doge-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "DOT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 5.11,
+      "rate": 0.68,
       "type": "APR",
       "id": "okx-dot-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "ETH",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.8,
+      "rate": 0.75,
       "type": "APR",
       "id": "okx-eth-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3817,110 +3823,110 @@
       "asset": "GRAM",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.61,
+      "rate": 0.6,
       "type": "APR",
       "id": "okx-gram-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "HYPE",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.11,
+      "rate": 0.1,
       "type": "APR",
       "id": "okx-hype-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "LINK",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.12,
+      "rate": 0.11,
       "type": "APR",
       "id": "okx-link-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "LTC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.14,
+      "rate": 0.12,
       "type": "APR",
       "id": "okx-ltc-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "NEAR",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.26,
+      "rate": 0.23,
       "type": "APR",
       "id": "okx-near-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "POL",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.67,
+      "rate": 0.69,
       "type": "APR",
       "id": "okx-pol-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "SOL",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 3.09,
+      "rate": 3.37,
       "type": "APR",
       "id": "okx-sol-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "SUI",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.42,
+      "rate": 0.32,
       "type": "APR",
       "id": "okx-sui-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "TRX",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 3.39,
+      "rate": 2.84,
       "type": "APR",
       "id": "okx-trx-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
       "asset": "USDC",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 1.69,
+      "rate": 1.76,
       "type": "APR",
       "id": "okx-usdc-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3941,11 +3947,11 @@
       "asset": "USDT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 2.49,
+      "rate": 2.53,
       "type": "APR",
       "id": "okx-usdt-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3966,11 +3972,11 @@
       "asset": "XAUT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.47,
+      "rate": 0.52,
       "type": "APR",
       "id": "okx-xaut-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "okx",
@@ -3991,11 +3997,11 @@
       "asset": "XRP",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 0.19,
+      "rate": 0.18,
       "type": "APR",
       "id": "okx-xrp-simple-earn-flexible",
       "source": "api",
-      "updatedAt": "2026-12-01T11:48:14.030Z"
+      "updatedAt": "2026-12-02T18:13:56.171Z"
     },
     {
       "platformId": "telegram-wallet",
@@ -4103,186 +4109,6 @@
       "id": "telegram-wallet-usdt-earn-flexible",
       "source": "manual",
       "updatedAt": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "ADA",
-      "product": "Earn",
-      "termDays": 0,
-      "rate": 2,
-      "type": "APR",
-      "id": "weex-ada-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "BTC",
-      "product": "Earn",
-      "termDays": 30,
-      "rate": 2,
-      "type": "APR",
-      "id": "weex-btc-earn-30d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "ETH",
-      "product": "Earn",
-      "termDays": 14,
-      "rate": 2.5,
-      "type": "APR",
-      "id": "weex-eth-earn-14d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "ETH",
-      "product": "Earn",
-      "termDays": 30,
-      "rate": 3,
-      "type": "APR",
-      "id": "weex-eth-earn-30d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "ETH",
-      "product": "Earn",
-      "termDays": 7,
-      "rate": 2.3,
-      "type": "APR",
-      "id": "weex-eth-earn-7d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "HYPE",
-      "product": "Earn",
-      "termDays": 0,
-      "rate": 2,
-      "type": "APR",
-      "id": "weex-hype-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "LINK",
-      "product": "Earn",
-      "termDays": 30,
-      "rate": 2,
-      "type": "APR",
-      "id": "weex-link-earn-30d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "LINK",
-      "product": "Earn",
-      "termDays": 0,
-      "rate": 0.5,
-      "type": "APR",
-      "id": "weex-link-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "SOL",
-      "product": "Earn",
-      "termDays": 14,
-      "rate": 4.5,
-      "type": "APR",
-      "id": "weex-sol-earn-14d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "SOL",
-      "product": "Earn",
-      "termDays": 30,
-      "rate": 5,
-      "type": "APR",
-      "id": "weex-sol-earn-30d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "SOL",
-      "product": "Earn",
-      "termDays": 7,
-      "rate": 4.2,
-      "type": "APR",
-      "id": "weex-sol-earn-7d",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "TRX",
-      "product": "Earn",
-      "termDays": 0,
-      "rate": 2,
-      "type": "APR",
-      "id": "weex-trx-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "USDT",
-      "product": "Auto Earn",
-      "termDays": 7,
-      "rate": 100,
-      "type": "APR",
-      "audience": "new-user",
-      "maxAmount": 200,
-      "note": "Then 3% APR",
-      "id": "weex-usdt-auto-earn-7d-new-user",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "USDT",
-      "product": "Auto Earn",
-      "termDays": 0,
-      "rate": 10,
-      "type": "APR",
-      "tiers": [
-        {
-          "min": 0,
-          "max": 200,
-          "rate": 10
-        },
-        {
-          "min": 200,
-          "max": null,
-          "rate": 3
-        }
-      ],
-      "id": "weex-usdt-auto-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "platformId": "weex",
-      "asset": "XRP",
-      "product": "Earn",
-      "termDays": 0,
-      "rate": 3,
-      "type": "APR",
-      "id": "weex-xrp-earn-flexible",
-      "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
     }
   ]
 }
