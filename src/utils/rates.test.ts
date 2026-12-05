@@ -11,7 +11,7 @@ import {
   estimatedReward,
   isBoosted,
   isStale,
-  manualExpiries,
+  manualRechecks,
   mergeRates,
   offerId,
   offerProblem,
@@ -227,7 +227,7 @@ describe('mergeRates', () => {
       now,
     });
     expect(summarizeChanges(withApp, next)).toContain(
-      '- `bybit-usdt-app-savings-flexible`: removed from manual-rates.json or verified more than 30 days ago'
+      '- `bybit-usdt-app-savings-flexible`: removed from manual-rates.json'
     );
   });
 
@@ -277,7 +277,7 @@ describe('mergeRates', () => {
     expect(summary).toContain('### Big moves (1)\n- `gate-trx`: 8.17% → 1.3% APR');
     expect(summary).toContain('### Rate changes (1)\n- `gate-usdt`: 2.46% → 2.43% APR');
     expect(summary).toContain('- `gate-usds`: no longer listed by gate');
-    expect(summary).toContain('- `weex-usdt`: removed from manual-rates.json or verified more than 30 days ago');
+    expect(summary).toContain('- `weex-usdt`: removed from manual-rates.json');
     expect(summary).toContain('- `old-usdt`: old has no source any more');
     expect(summary).toContain('### Failed sources (0)\nNone.');
     expect(holdReasons(before, after)).toEqual(['1 big move', '3 removed offers']);
@@ -338,8 +338,9 @@ describe('toRateRow', () => {
     expect(toRateRow(stored, new Date('2026-10-20T00:00:00Z')).stale).toBe(true);
   });
 
-  it('never marks manual rates as stale', () => {
+  it('marks manual rates as stale only after 7 days', () => {
     expect(toRateRow({ ...stored, source: 'manual' }, new Date('2026-10-20T00:00:00Z')).stale).toBe(false);
+    expect(toRateRow({ ...stored, source: 'manual' }, new Date('2026-10-22T00:00:00Z')).stale).toBe(true);
   });
 });
 
@@ -410,11 +411,11 @@ describe('manual offer age', () => {
     verifiedAt,
   });
 
-  it('keeps manual offers for 30 days after they were verified', () => {
+  it('never drops manual offers, however old', () => {
     const merged = (verifiedAt: string) =>
       mergeRates({ previous: null, results: {}, manual: [manual(verifiedAt)], now });
     expect(merged('2026-09-15T06:00:00Z').offers).toHaveLength(1);
-    expect(merged('2026-09-13T06:00:00Z').offers).toHaveLength(0);
+    expect(merged('2025-01-01T06:00:00Z').offers).toHaveLength(1);
   });
 });
 
@@ -461,9 +462,11 @@ describe('applyManualOffers', () => {
       source: 'manual',
       updatedAt: '2026-10-30T00:00:00.000Z',
     });
-    // Too old: Walt is dropped along with its source entry.
-    expect(next.offers.some((o) => o.platformId === 'walt')).toBe(false);
-    expect(Object.keys(next.sources)).toEqual(['bybit', 'gate', 'weex']);
+    // Old manual offers stay, with their check date.
+    expect(next.offers.find((o) => o.platformId === 'walt')).toMatchObject({
+      updatedAt: '2026-09-20T00:00:00.000Z',
+    });
+    expect(Object.keys(next.sources)).toEqual(['bybit', 'gate', 'weex', 'walt']);
     expect(next.sources.gate).toEqual(file.sources.gate);
     expect(next.sources.weex).toMatchObject({ status: 'manual', offers: 1, checkedAt: now.toISOString() });
   });
@@ -475,7 +478,7 @@ describe('applyManualOffers', () => {
   });
 });
 
-describe('manual rates expiry warning', () => {
+describe('manual rates re-check list', () => {
   const withManual = (generatedAt: string, ...verified: [string, string][]): RatesFile => ({
     generatedAt,
     sources: {},
@@ -487,27 +490,28 @@ describe('manual rates expiry warning', () => {
     })),
   });
 
-  it('warns from 7 days before the oldest offer of a platform drops off', () => {
+  it('lists a platform once its oldest manual offer is more than 7 days old', () => {
     const at = (generatedAt: string) =>
-      manualExpiries(
+      manualRechecks(
         withManual(generatedAt, ['walt', '2026-10-21T00:00:00.000Z'], ['walt', '2026-10-30T00:00:00.000Z'])
       );
-    expect(at('2026-11-12T00:00:00.000Z')).toEqual([]); // 8 days left
-    expect(at('2026-11-13T00:00:00.000Z')).toEqual([{ platformId: 'walt', dropsOn: '2026-11-20', daysLeft: 7 }]);
-    expect(at('2026-11-19T02:00:00.000Z')).toEqual([{ platformId: 'walt', dropsOn: '2026-11-20', daysLeft: 1 }]);
-    expect(at('2026-11-20T00:00:00.000Z')[0].daysLeft).toBe(0);
+    expect(at('2026-10-28T00:00:00.000Z')).toEqual([]); // 7 days old
+    expect(at('2026-10-29T02:00:00.000Z')).toEqual([{ platformId: 'walt', checkedOn: '2026-10-21', daysOld: 8 }]);
+    expect(at('2026-12-05T00:00:00.000Z')[0].daysOld).toBe(45);
   });
 
-  it('puts the warning in the PR summary and asks for review', () => {
+  it('lists old manual rates in the PR summary without holding it', () => {
     const next = withManual(
-      '2026-11-16T02:00:00.000Z',
+      '2026-11-05T02:00:00.000Z',
       ['weex', '2026-10-30T00:00:00.000Z'],
       ['walt', '2026-10-21T00:00:00.000Z']
     );
-    expect(holdReasons(next, next)).toEqual(['manual rates expiring (walt)']);
+    expect(holdReasons(next, next)).toEqual([]);
     const summary = summarizeChanges(next, next);
-    expect(summary.startsWith('**Needs review:** manual rates expiring (walt).')).toBe(true);
-    expect(summary).toContain('### Manual rates to re-check (1)\n- walt: drops off on Nov 20, 2026 (4 days left)');
+    expect(summary.startsWith('**Quiet day:**')).toBe(true);
+    expect(summary).toContain(
+      '### Manual rates to re-check (1)\n- walt: oldest rate checked Oct 21, 2026 (15 days ago)'
+    );
     expect(summarizeChanges(next, withManual('2026-11-01T00:00:00.000Z'))).not.toContain('Manual rates to re-check');
   });
 });
