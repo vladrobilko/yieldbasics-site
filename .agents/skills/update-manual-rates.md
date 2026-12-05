@@ -1,6 +1,6 @@
 # Update Manual Rates (WEEX, Walt, Aave App, Bybit fixed terms)
 
-WEEX and Walt (`telegram-wallet`) show earn rates only to signed-in users, and the Aave App only inside its mobile app (entries use `platformId: "aave"`, `product: "Aave App"`, next to the fetched Aave protocol rates). Bybit's fixed terms and new-user offer (`Fixed Savings`, `Fixed Rate Loan`) are only on bybit.com/en/earn/easy-earn, behind bot protection; its flexible and on-chain rates are fetched. OKX's new-user bonuses don't reach the GitHub runners (US), so they are kept by hand too; the caps are in the FAQ on okx.com/earn/simple-earn. Skip products marked "VIP Only". So the owner takes screenshots and an agent copies the rates into `src/data/manual-rates.json`. Manual offers drop off the site 30 days after their `verifiedAt`; the daily rates PR warns 7 days before ("Manual rates to re-check"). Aim to re-check every 2–3 days.
+WEEX and Walt (`telegram-wallet`) show earn rates only to signed-in users, and the Aave App only inside its mobile app (entries use `platformId: "aave"`, `product: "Aave App"`, next to the fetched Aave protocol rates). Bybit's fixed terms and new-user offer (`Fixed Savings`, `Fixed Rate Loan`) are only on bybit.com/en/earn/easy-earn, behind bot protection; its flexible and on-chain rates are fetched. OKX's new-user bonuses don't reach the GitHub runners (US), so they are kept by hand too; the caps are in the FAQ on okx.com/earn/simple-earn. Skip products marked "VIP Only". So the owner takes screenshots and an agent copies the rates into `src/data/manual-rates.json`. Manual offers stay on the site however old. After 7 days they show a "Checked <date>" hint and the daily rates PR lists them under "Manual rates to re-check". Aim to re-check every 2–3 days.
 
 The rates come either from the owner's screenshots (below) or from the owner's own Chrome during `check-rates-in-browser.md`. **Never** sign in, type a password or solve a bot check yourself; the owner signs in. **Never** commit the screenshots (the repo is public).
 
@@ -33,6 +33,6 @@ Use the newest date folder unless the owner names another. The folder date is th
    - a table of changes: offer, old → new
    - the offers re-dated with no change (a count per platform is enough)
    - "Skipped" and "Couldn't read" lists, if any
-   - each platform's new drop-off date (oldest `verifiedAt` + 30 days)
+   - each platform's oldest `verifiedAt` after the update
 
    Show the owner the diff and merge after their OK, as with any PR.

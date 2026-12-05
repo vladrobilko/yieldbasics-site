@@ -80,8 +80,11 @@ export const MAX_NEW_USER_RATE = 1000;
 /** Dollar coins: for these a new-user offer's estimated reward is shown in dollars. */
 export const DOLLAR_ASSETS: readonly string[] = ['USDT', 'USDC', 'USDS', 'GHO', 'USDe'];
 
-/** Manual offers are dropped this long after they were last verified, so forgotten entries don't linger. */
-export const MANUAL_MAX_AGE_DAYS = 30;
+/**
+ * Manual offers older than this show their check date on the site and are listed for a re-check
+ * in the daily PR. They are never dropped: an old rate with its date beats an empty row.
+ */
+export const MANUAL_STALE_AFTER_DAYS = 7;
 
 /** Rounds a percentage to two decimals. */
 export const roundRate = (rate: number): number => Math.round(rate * 100) / 100;
@@ -236,8 +239,8 @@ export interface MergeInput {
 /**
  * Builds the new rates file. Fresh results replace a platform's offers; when a
  * platform fails, its previous offers are kept (with their old `updatedAt`) so
- * one broken source never empties the table. Manual offers are added until
- * MANUAL_MAX_AGE_DAYS after they were verified, unless a fetched offer has the same id.
+ * one broken source never empties the table. Manual offers are always added and
+ * replace a fetched offer with the same id.
  */
 export const mergeRates = ({ previous, results, manual, now }: MergeInput): RatesFile => {
   const nowIso = now.toISOString();
@@ -273,8 +276,7 @@ export const mergeRates = ({ previous, results, manual, now }: MergeInput): Rate
 
 /**
  * Replaces the manual offers of a rates file with the current ones from
- * manual-rates.json (dropping those verified more than MANUAL_MAX_AGE_DAYS
- * ago). A manual offer replaces a fetched one with the same id: it adds what the API lacks, e.g. a bonus).
+ * manual-rates.json, however old. A manual offer replaces a fetched one with the same id: it adds what the API lacks, e.g. a bonus).
  * Fetched offers and `generatedAt` are kept, so `npm run rates:manual`
  * can publish a manual check without fetching every source again.
  */
@@ -285,7 +287,7 @@ export const applyManualOffers = (file: RatesFile, manual: readonly ManualOffer[
       .map(([platformId]) => platformId)
   );
   const sources = Object.fromEntries(Object.entries(file.sources).filter(([platformId]) => fetched.has(platformId)));
-  const manualOffers = dedupeOffers(manual.filter((offer) => !isStale(offer.verifiedAt, now, MANUAL_MAX_AGE_DAYS)));
+  const manualOffers = dedupeOffers(manual);
   const manualIds = new Set(manualOffers.map((offer) => offerId(offer)));
   const offers = file.offers.filter((offer) => offer.source !== 'manual' && !manualIds.has(offer.id));
   for (const { verifiedAt, ...offer } of manualOffers) {
@@ -326,7 +328,7 @@ export interface RateRow {
   maxReward: number | null;
   source: SourceKind;
   updatedAt: string;
-  /** Fetched more than STALE_AFTER_DAYS ago. Manual rates are never stale; they expire after MANUAL_MAX_AGE_DAYS. */
+  /** Fetched more than STALE_AFTER_DAYS ago, or a manual rate checked more than MANUAL_STALE_AFTER_DAYS ago. */
   stale: boolean;
 }
 
@@ -348,7 +350,7 @@ export const toRateRow = (offer: StoredOffer, now: Date): RateRow => {
     maxReward: offer.audience === 'new-user' ? estimatedReward(offer) : null,
     source: offer.source,
     updatedAt: offer.updatedAt,
-    stale: offer.source !== 'manual' && isStale(offer.updatedAt, now),
+    stale: isStale(offer.updatedAt, now, offer.source === 'manual' ? MANUAL_STALE_AFTER_DAYS : STALE_AFTER_DAYS),
   };
 };
 
@@ -389,22 +391,19 @@ const diffRates = (previous: RatesFile | null, next: RatesFile) => {
 
 const plural = (count: number, word: string) => `${count} ${word}${count === 1 ? '' : 's'}`;
 
-/** Warn this many days before manual offers are dropped. */
-export const MANUAL_WARN_DAYS = 7;
-
-export interface ManualExpiry {
+export interface ManualRecheck {
   platformId: string;
-  /** ISO date the oldest manual offer of the platform drops off the site. */
-  dropsOn: string;
-  daysLeft: number;
+  /** ISO date of the platform's oldest manual check. */
+  checkedOn: string;
+  daysOld: number;
 }
 
 /**
- * Manual platforms whose oldest offer drops off within MANUAL_WARN_DAYS of the
- * file's `generatedAt`, soonest first. Manual offers carry their `verifiedAt`
- * as `updatedAt`.
+ * Manual platforms whose oldest offer was checked more than MANUAL_STALE_AFTER_DAYS
+ * before the file's `generatedAt`, oldest first. Manual offers carry their
+ * `verifiedAt` as `updatedAt`.
  */
-export const manualExpiries = (rates: RatesFile): ManualExpiry[] => {
+export const manualRechecks = (rates: RatesFile): ManualRecheck[] => {
   const oldest = new Map<string, number>();
   for (const offer of rates.offers) {
     if (offer.source !== 'manual') continue;
@@ -413,30 +412,26 @@ export const manualExpiries = (rates: RatesFile): ManualExpiry[] => {
   }
   const now = new Date(rates.generatedAt).getTime();
   return [...oldest]
-    .map(([platformId, verified]) => {
-      const drops = verified + MANUAL_MAX_AGE_DAYS * DAY_MS;
-      return {
-        platformId,
-        dropsOn: new Date(drops).toISOString().slice(0, 10),
-        daysLeft: Math.ceil((drops - now) / DAY_MS),
-      };
-    })
-    .filter((expiry) => expiry.daysLeft <= MANUAL_WARN_DAYS)
-    .sort((x, y) => x.daysLeft - y.daysLeft);
+    .map(([platformId, checked]) => ({
+      platformId,
+      checkedOn: new Date(checked).toISOString().slice(0, 10),
+      daysOld: Math.floor((now - checked) / DAY_MS),
+    }))
+    .filter((recheck) => recheck.daysOld > MANUAL_STALE_AFTER_DAYS)
+    .sort((x, y) => y.daysOld - x.daysOld);
 };
 
 /**
  * Why the daily rates PR needs a person to look at it: big moves, removed
- * offers, failed sources or manual rates about to drop off. Empty on a quiet day.
+ * offers or failed sources. Empty on a quiet day. Old manual rates are only
+ * listed in the summary, since they stay on the site with their date.
  */
 export const holdReasons = (previous: RatesFile | null, next: RatesFile): string[] => {
   const { bigMoves, removed, failed } = diffRates(previous, next);
-  const expiring = manualExpiries(next);
   return [
     ...(bigMoves.length ? [plural(bigMoves.length, 'big move')] : []),
     ...(removed.length ? [plural(removed.length, 'removed offer')] : []),
     ...(failed.length ? [plural(failed.length, 'failed source')] : []),
-    ...(expiring.length ? [`manual rates expiring (${expiring.map((e) => e.platformId).join(', ')})`] : []),
   ];
 };
 
@@ -444,10 +439,9 @@ export const holdReasons = (previous: RatesFile | null, next: RatesFile): string
 export const summarizeChanges = (previous: RatesFile | null, next: RatesFile): string => {
   const { bigMoves, changes, added, removed, failed } = diffRates(previous, next);
   const reasons = holdReasons(previous, next);
-  const expiring = manualExpiries(next).map(({ platformId, dropsOn, daysLeft }) =>
-    daysLeft <= 0
-      ? `- ${platformId}: drops off today (${formatRateDate(dropsOn)})`
-      : `- ${platformId}: drops off on ${formatRateDate(dropsOn)} (${plural(daysLeft, 'day')} left)`
+  const rechecks = manualRechecks(next).map(
+    ({ platformId, checkedOn, daysOld }) =>
+      `- ${platformId}: oldest rate checked ${formatRateDate(checkedOn)} (${plural(daysOld, 'day')} ago)`
   );
   const section = (title: string, lines: string[], empty: string) => [
     `### ${title} (${lines.length})`,
@@ -457,14 +451,14 @@ export const summarizeChanges = (previous: RatesFile | null, next: RatesFile): s
   return [
     reasons.length
       ? `**Needs review:** ${reasons.join(', ')}. Check them before merging.`
-      : '**Quiet day:** no big moves, removed offers, failed sources or expiring manual rates. Safe to merge.',
+      : '**Quiet day:** no big moves, removed offers or failed sources. Safe to merge.',
     '',
     ...section('Big moves', bigMoves, 'None.'),
     ...section('Rate changes', changes, 'No rate changes.'),
     ...section('New offers', added, 'None.'),
     ...section('Removed offers', removed, 'None.'),
     ...section('Failed sources', failed, 'None.'),
-    ...(expiring.length ? section('Manual rates to re-check', expiring, '') : []),
+    ...(rechecks.length ? section('Manual rates to re-check', rechecks, '') : []),
   ]
     .join('\n')
     .trimEnd();
@@ -475,8 +469,7 @@ const isBigMove = (from: number, to: number): boolean =>
   Math.abs(to - from) >= 1 && Math.abs(to - from) >= Math.abs(from) * 0.3;
 
 const removalReason = ({ platformId, source }: StoredOffer, status: SourceStatus | undefined): string => {
-  if (source === 'manual' || status?.status === 'manual')
-    return `removed from manual-rates.json or verified more than ${MANUAL_MAX_AGE_DAYS} days ago`;
+  if (source === 'manual' || status?.status === 'manual') return 'removed from manual-rates.json';
   if (!status) return `${platformId} has no source any more`;
   return `no longer listed by ${platformId}`;
 };

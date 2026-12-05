@@ -49,9 +49,14 @@
       "updatedAt": "2026-12-02T18:13:56.171Z",
       "offers": 9
     },
+    "weex": {
+      "status": "manual",
+      "checkedAt": "2026-12-05T11:40:37.867Z",
+      "offers": 20
+    },
     "telegram-wallet": {
       "status": "manual",
-      "checkedAt": "2026-12-02T18:13:56.171Z",
+      "checkedAt": "2026-12-05T11:40:37.867Z",
       "offers": 5
     }
   },
@@ -107,6 +112,18 @@
     {
       "platformId": "aave",
       "asset": "GHO",
+      "product": "Aave App",
+      "termDays": 0,
+      "rate": 6,
+      "type": "APY",
+      "note": "+0.25% if your balance grows by $1,000 a month",
+      "id": "aave-gho-aave-app-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "platformId": "aave",
+      "asset": "GHO",
       "product": "Supply",
       "termDays": 0,
       "rate": 1.95,
@@ -131,6 +148,18 @@
     {
       "platformId": "aave",
       "asset": "USDC",
+      "product": "Aave App",
+      "termDays": 0,
+      "rate": 6,
+      "type": "APY",
+      "note": "+0.25% if your balance grows by $1,000 a month",
+      "id": "aave-usdc-aave-app-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "platformId": "aave",
+      "asset": "USDC",
       "product": "Supply",
       "termDays": 0,
       "rate": 4.99,
@@ -151,6 +180,18 @@
       "id": "aave-usde-supply-flexible",
       "source": "api",
       "updatedAt": "2026-12-02T18:13:56.171Z"
+    },
+    {
+      "platformId": "aave",
+      "asset": "USDT",
+      "product": "Aave App",
+      "termDays": 0,
+      "rate": 6,
+      "type": "APY",
+      "note": "+0.25% if your balance grows by $1,000 a month",
+      "id": "aave-usdt-aave-app-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-01T00:00:00.000Z"
     },
     {
       "platformId": "aave",
@@ -4109,6 +4150,302 @@
       "id": "telegram-wallet-usdt-earn-flexible",
       "source": "manual",
       "updatedAt": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "ADA",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 2,
+      "type": "APR",
+      "id": "weex-ada-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "BTC",
+      "product": "Earn",
+      "termDays": 30,
+      "rate": 2,
+      "type": "APR",
+      "id": "weex-btc-earn-30d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "BTC",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 8,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 0.005,
+          "rate": 8
+        },
+        {
+          "min": 0.005,
+          "max": null,
+          "rate": 0.9
+        }
+      ],
+      "note": "Limited-time rate",
+      "id": "weex-btc-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "DOGE",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 5,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 2000,
+          "rate": 5
+        },
+        {
+          "min": 2000,
+          "max": null,
+          "rate": 2
+        }
+      ],
+      "id": "weex-doge-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "ETH",
+      "product": "Earn",
+      "termDays": 14,
+      "rate": 2.5,
+      "type": "APR",
+      "id": "weex-eth-earn-14d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "ETH",
+      "product": "Earn",
+      "termDays": 30,
+      "rate": 3,
+      "type": "APR",
+      "id": "weex-eth-earn-30d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "ETH",
+      "product": "Earn",
+      "termDays": 7,
+      "rate": 2.3,
+      "type": "APR",
+      "id": "weex-eth-earn-7d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "ETH",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 8,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 0.2,
+          "rate": 8
+        },
+        {
+          "min": 0.2,
+          "max": null,
+          "rate": 2
+        }
+      ],
+      "id": "weex-eth-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "HYPE",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 2,
+      "type": "APR",
+      "id": "weex-hype-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "LINK",
+      "product": "Earn",
+      "termDays": 30,
+      "rate": 2,
+      "type": "APR",
+      "id": "weex-link-earn-30d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "LINK",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 0.5,
+      "type": "APR",
+      "id": "weex-link-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "SOL",
+      "product": "Earn",
+      "termDays": 14,
+      "rate": 4.5,
+      "type": "APR",
+      "id": "weex-sol-earn-14d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "SOL",
+      "product": "Earn",
+      "termDays": 30,
+      "rate": 5,
+      "type": "APR",
+      "id": "weex-sol-earn-30d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "SOL",
+      "product": "Earn",
+      "termDays": 7,
+      "rate": 4.2,
+      "type": "APR",
+      "id": "weex-sol-earn-7d",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "SOL",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 8,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 3,
+          "rate": 8
+        },
+        {
+          "min": 3,
+          "max": null,
+          "rate": 4
+        }
+      ],
+      "id": "weex-sol-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "TRX",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 2,
+      "type": "APR",
+      "id": "weex-trx-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "USDC",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 8,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 200,
+          "rate": 8
+        },
+        {
+          "min": 200,
+          "max": null,
+          "rate": 3
+        }
+      ],
+      "id": "weex-usdc-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "USDT",
+      "product": "Auto Earn",
+      "termDays": 7,
+      "rate": 100,
+      "type": "APR",
+      "audience": "new-user",
+      "maxAmount": 200,
+      "note": "Then 3% APR",
+      "id": "weex-usdt-auto-earn-7d-new-user",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "USDT",
+      "product": "Auto Earn",
+      "termDays": 0,
+      "rate": 10,
+      "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 200,
+          "rate": 10
+        },
+        {
+          "min": 200,
+          "max": null,
+          "rate": 3
+        }
+      ],
+      "id": "weex-usdt-auto-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "asset": "XRP",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 3,
+      "type": "APR",
+      "id": "weex-xrp-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
     }
   ]
 }
