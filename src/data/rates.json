@@ -51,12 +51,12 @@
     },
     "weex": {
       "status": "manual",
-      "checkedAt": "2026-12-05T11:40:37.867Z",
-      "offers": 20
+      "checkedAt": "2026-12-05T11:55:44.716Z",
+      "offers": 25
     },
     "telegram-wallet": {
       "status": "manual",
-      "checkedAt": "2026-12-05T11:40:37.867Z",
+      "checkedAt": "2026-12-05T11:55:44.716Z",
       "offers": 5
     }
   },
@@ -1159,11 +1159,11 @@
       "asset": "USDC",
       "product": "Fixed Rate Loan",
       "termDays": 7,
-      "rate": 3.45,
+      "rate": 2,
       "type": "APR",
       "id": "bybit-usdc-fixed-rate-loan-7d",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
@@ -1203,23 +1203,34 @@
       "platformId": "bybit",
       "asset": "USDT",
       "product": "Fixed Rate Loan",
+      "termDays": 180,
+      "rate": 5.99,
+      "type": "APR",
+      "id": "bybit-usdt-fixed-rate-loan-180d",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "USDT",
+      "product": "Fixed Rate Loan",
       "termDays": 60,
-      "rate": 4.98,
+      "rate": 5.97,
       "type": "APR",
       "id": "bybit-usdt-fixed-rate-loan-60d",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
       "asset": "USDT",
       "product": "Fixed Rate Loan",
       "termDays": 90,
-      "rate": 4.5,
+      "rate": 2,
       "type": "APR",
       "id": "bybit-usdt-fixed-rate-loan-90d",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
@@ -1232,7 +1243,7 @@
       "note": "Bybit Earn new users only",
       "id": "bybit-usdt-fixed-savings-2d-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
@@ -1243,7 +1254,7 @@
       "type": "APR",
       "id": "bybit-usdt-fixed-savings-7d",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
@@ -1282,17 +1293,6 @@
     {
       "platformId": "bybit",
       "asset": "XAUT",
-      "product": "Fixed Savings",
-      "termDays": 90,
-      "rate": 2.83,
-      "type": "APR",
-      "id": "bybit-xaut-fixed-savings-90d",
-      "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "platformId": "bybit",
-      "asset": "XAUT",
       "product": "Flexible Savings",
       "termDays": 0,
       "rate": 6,
@@ -1322,7 +1322,7 @@
       "type": "APR",
       "id": "bybit-xrp-fixed-savings-90d",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "bybit",
@@ -2172,7 +2172,7 @@
       "note": "5% bonus paid in GT",
       "id": "gate-btc-simple-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "gate",
@@ -2267,24 +2267,24 @@
       "asset": "ETH",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 6.83,
+      "rate": 6.94,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 0.2,
-          "rate": 6.83
+          "rate": 6.94
         },
         {
           "min": 0.2,
           "max": null,
-          "rate": 1.83
+          "rate": 1.94
         }
       ],
       "note": "5% bonus paid in GT",
       "id": "gate-eth-simple-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "gate",
@@ -2480,24 +2480,24 @@
       "asset": "USDT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 8.29,
+      "rate": 6.71,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 500,
-          "rate": 8.29
+          "rate": 6.71
         },
         {
           "min": 500,
           "max": null,
-          "rate": 3.29
+          "rate": 1.71
         }
       ],
       "note": "5% bonus paid in GT",
       "id": "gate-usdt-simple-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "gate",
@@ -3810,7 +3810,7 @@
       "note": "For 180 days, then the regular rate",
       "id": "okx-btc-simple-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "okx",
@@ -3857,7 +3857,7 @@
       "note": "For 180 days, then the regular rate",
       "id": "okx-eth-simple-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "okx",
@@ -3981,7 +3981,7 @@
       "note": "For 180 days, then the regular rate",
       "id": "okx-usdc-simple-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "okx",
@@ -4006,7 +4006,7 @@
       "note": "For 180 days, then the regular rate",
       "id": "okx-usdt-simple-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "okx",
@@ -4031,7 +4031,7 @@
       "note": "For 90 days, then the regular rate",
       "id": "okx-xaut-simple-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "okx",
@@ -4049,59 +4049,46 @@
       "asset": "ETH",
       "product": "Earn",
       "termDays": 0,
-      "rate": 5.01,
+      "rate": 4.78,
       "type": "APY",
       "tiers": [
         {
           "min": 0,
           "max": 4.2,
-          "rate": 5.01
+          "rate": 4.78
         },
         {
           "min": 4.2,
           "max": null,
-          "rate": 2.95
+          "rate": 2.72
         }
       ],
       "note": "Bonus rate for the first 30 days",
       "id": "telegram-wallet-eth-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "GRAM",
       "product": "Earn",
       "termDays": 0,
-      "rate": 13.89,
+      "rate": 13.43,
       "type": "APY",
       "id": "telegram-wallet-gram-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "SOL",
       "product": "Earn",
       "termDays": 0,
-      "rate": 15.71,
+      "rate": 4.71,
       "type": "APY",
-      "tiers": [
-        {
-          "min": 0,
-          "max": 7,
-          "rate": 15.71
-        },
-        {
-          "min": 7,
-          "max": null,
-          "rate": 5.19
-        }
-      ],
-      "note": "Bonus rate for the first 30 days",
       "id": "telegram-wallet-sol-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
@@ -4125,7 +4112,7 @@
       "note": "Bonus rate for the first 60 days",
       "id": "telegram-wallet-trx-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
@@ -4143,13 +4130,13 @@
         {
           "min": 100,
           "max": null,
-          "rate": 4.58
+          "rate": 4.13
         }
       ],
       "note": "Walt Dollars balance, held as Ethena USDe",
       "id": "telegram-wallet-usdt-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4160,7 +4147,29 @@
       "type": "APR",
       "id": "weex-ada-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "product": "Earn",
+      "type": "APR",
+      "asset": "BNB",
+      "termDays": 30,
+      "rate": 0.35,
+      "id": "weex-bnb-earn-30d",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "product": "Earn",
+      "type": "APR",
+      "asset": "BNB",
+      "termDays": 0,
+      "rate": 0.25,
+      "id": "weex-bnb-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4171,7 +4180,18 @@
       "type": "APR",
       "id": "weex-btc-earn-30d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "product": "Earn",
+      "type": "APR",
+      "asset": "BTC",
+      "termDays": 60,
+      "rate": 3,
+      "id": "weex-btc-earn-60d",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4189,13 +4209,13 @@
         {
           "min": 0.005,
           "max": null,
-          "rate": 0.9
+          "rate": 1.5
         }
       ],
       "note": "Limited-time rate",
       "id": "weex-btc-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-10-30T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4218,7 +4238,7 @@
       ],
       "id": "weex-doge-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-10-30T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4229,7 +4249,7 @@
       "type": "APR",
       "id": "weex-eth-earn-14d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4240,7 +4260,7 @@
       "type": "APR",
       "id": "weex-eth-earn-30d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4251,7 +4271,7 @@
       "type": "APR",
       "id": "weex-eth-earn-7d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4274,7 +4294,7 @@
       ],
       "id": "weex-eth-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-10-30T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4296,7 +4316,7 @@
       "type": "APR",
       "id": "weex-link-earn-30d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4307,7 +4327,18 @@
       "type": "APR",
       "id": "weex-link-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "product": "Earn",
+      "type": "APR",
+      "asset": "NEAR",
+      "termDays": 0,
+      "rate": 0.3,
+      "id": "weex-near-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4318,7 +4349,7 @@
       "type": "APR",
       "id": "weex-sol-earn-14d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4329,7 +4360,7 @@
       "type": "APR",
       "id": "weex-sol-earn-30d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4340,7 +4371,7 @@
       "type": "APR",
       "id": "weex-sol-earn-7d",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4363,7 +4394,18 @@
       ],
       "id": "weex-sol-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-10-30T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "platformId": "weex",
+      "product": "Earn",
+      "type": "APR",
+      "asset": "SUI",
+      "termDays": 0,
+      "rate": 0.8,
+      "id": "weex-sui-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4374,7 +4416,7 @@
       "type": "APR",
       "id": "weex-trx-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4397,7 +4439,7 @@
       ],
       "id": "weex-usdc-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-10-30T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4411,7 +4453,7 @@
       "note": "Then 3% APR",
       "id": "weex-usdt-auto-earn-7d-new-user",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4434,7 +4476,7 @@
       ],
       "id": "weex-usdt-auto-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "platformId": "weex",
@@ -4443,9 +4485,21 @@
       "termDays": 0,
       "rate": 3,
       "type": "APR",
+      "tiers": [
+        {
+          "min": 0,
+          "max": 200,
+          "rate": 3
+        },
+        {
+          "min": 200,
+          "max": null,
+          "rate": 0.5
+        }
+      ],
       "id": "weex-xrp-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     }
   ]
 }
