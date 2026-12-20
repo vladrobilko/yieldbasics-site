@@ -9,6 +9,7 @@ import {
   PROFILE_MAX_AGE_DAYS,
   staleProfiles,
 } from '~/data/platforms';
+import { rateRows } from '~/data/yields';
 
 describe('platforms', () => {
   it('has unique ids', () => {
@@ -71,6 +72,28 @@ describe('platform profiles', () => {
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(slugs.every((slug) => /^[a-z0-9-]+$/.test(slug))).toBe(true);
     expect(platformSlug(getPlatform('telegram-wallet'))).toBe('walt');
+  });
+});
+
+describe('platform guides', () => {
+  const guides = platforms.flatMap((p) => (p.guide ? [{ platform: p, guide: p.guide }] : []));
+
+  it('covers exactly the coins the platform has offers for', () => {
+    for (const { platform, guide } of guides) {
+      const offered = new Set(rateRows.filter((row) => row.platformId === platform.id).map((row) => row.asset));
+      expect(new Set(guide.earn.map((item) => item.asset)), platform.id).toEqual(offered);
+    }
+  });
+
+  it('links only to https pages', () => {
+    for (const { platform, guide } of guides) {
+      const links = [...guide.earn.map((item) => item.source), ...guide.start.links.map((link) => link.href)];
+      for (const link of links) expect(new URL(link).protocol, platform.id).toBe('https:');
+    }
+  });
+
+  it('holds no rates, which belong in the data', () => {
+    for (const { platform, guide } of guides) expect(JSON.stringify(guide), platform.id).not.toMatch(/\d\s?%/);
   });
 });
 

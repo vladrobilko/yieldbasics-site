@@ -18,6 +18,8 @@ C:\Users\vladr\Documents\YieldBasics\manual-rates\
 
 Use the newest date folder unless the owner names another. The folder date is the check date. Read every image (image files open like any other file). Fixed-term rates and amount tiers usually sit on their own screens, so a flexible-list screenshot does not re-date them.
 
+Walt shows each account its own rate: an account that has used an Earn product sees the regular rate, a fresh one sees the first-time bonus. Keep them as two entries, the bonus with `audience: "new-user"` and its `maxAmount`. The "Campaign details" of a coin with a bonus list both rates.
+
 ## Steps
 
 1. **List what's on screen.** For each screenshot, note every offer: coin, product name, term (flexible = `termDays: 0`), rate and APR/APY, amount tiers, caps (`maxAmount`), and whether it is for new users only (`audience: "new-user"`). If a value is cut off or unreadable, don't guess: list it under "Couldn't read".

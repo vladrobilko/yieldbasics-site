@@ -51,13 +51,13 @@
     },
     "weex": {
       "status": "manual",
-      "checkedAt": "2026-12-19T02:08:36.610Z",
+      "checkedAt": "2026-12-20T12:23:01.738Z",
       "offers": 25
     },
     "telegram-wallet": {
       "status": "manual",
-      "checkedAt": "2026-12-19T02:08:36.610Z",
-      "offers": 5
+      "checkedAt": "2026-12-20T12:23:01.738Z",
+      "offers": 8
     }
   },
   "offers": [
@@ -4042,70 +4042,84 @@
       "asset": "ETH",
       "product": "Earn",
       "termDays": 0,
-      "rate": 4.78,
+      "rate": 3.07,
       "type": "APY",
-      "tiers": [
-        {
-          "min": 0,
-          "max": 4.2,
-          "rate": 4.78
-        },
-        {
-          "min": 4.2,
-          "max": null,
-          "rate": 2.72
-        }
-      ],
-      "note": "Bonus rate for the first 30 days",
       "id": "telegram-wallet-eth-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-12-05T00:00:00.000Z"
+      "updatedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "platformId": "telegram-wallet",
+      "asset": "ETH",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 5.13,
+      "type": "APY",
+      "audience": "new-user",
+      "maxAmount": 4.2,
+      "note": "For 30 days, then the regular rate",
+      "id": "telegram-wallet-eth-earn-flexible-new-user",
+      "source": "manual",
+      "updatedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "GRAM",
       "product": "Earn",
       "termDays": 0,
-      "rate": 13.43,
+      "rate": 13.12,
       "type": "APY",
       "id": "telegram-wallet-gram-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-12-05T00:00:00.000Z"
+      "updatedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "SOL",
       "product": "Earn",
       "termDays": 0,
-      "rate": 4.71,
+      "rate": 4.87,
       "type": "APY",
       "id": "telegram-wallet-sol-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-12-05T00:00:00.000Z"
+      "updatedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "TRX",
       "product": "Earn",
       "termDays": 0,
-      "rate": 13.71,
+      "rate": 3.38,
       "type": "APY",
-      "tiers": [
-        {
-          "min": 0,
-          "max": 2500,
-          "rate": 13.71
-        },
-        {
-          "min": 2500,
-          "max": null,
-          "rate": 3.37
-        }
-      ],
-      "note": "Bonus rate for the first 60 days",
       "id": "telegram-wallet-trx-earn-flexible",
       "source": "manual",
-      "updatedAt": "2026-12-05T00:00:00.000Z"
+      "updatedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "platformId": "telegram-wallet",
+      "asset": "TRX",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 13.72,
+      "type": "APY",
+      "audience": "new-user",
+      "maxAmount": 2500,
+      "note": "For 60 days, then the regular rate",
+      "id": "telegram-wallet-trx-earn-flexible-new-user",
+      "source": "manual",
+      "updatedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "platformId": "telegram-wallet",
+      "asset": "USDT",
+      "product": "Earn",
+      "termDays": 0,
+      "rate": 4.13,
+      "type": "APY",
+      "note": "Walt Dollars balance, held as Ethena USDe",
+      "id": "telegram-wallet-usdt-earn-flexible",
+      "source": "manual",
+      "updatedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "platformId": "telegram-wallet",
@@ -4114,22 +4128,12 @@
       "termDays": 0,
       "rate": 9,
       "type": "APY",
-      "tiers": [
-        {
-          "min": 0,
-          "max": 100,
-          "rate": 9
-        },
-        {
-          "min": 100,
-          "max": null,
-          "rate": 4.13
-        }
-      ],
-      "note": "Walt Dollars balance, held as Ethena USDe",
-      "id": "telegram-wallet-usdt-earn-flexible",
+      "audience": "new-user",
+      "maxAmount": 100,
+      "note": "While the bonus pool lasts, then the regular rate",
+      "id": "telegram-wallet-usdt-earn-flexible-new-user",
       "source": "manual",
-      "updatedAt": "2026-12-05T00:00:00.000Z"
+      "updatedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "platformId": "weex",

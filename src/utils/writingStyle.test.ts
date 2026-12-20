@@ -35,9 +35,10 @@ describe('writing style', () => {
     expect(hits(text)).toEqual([]);
   });
 
-  it('platform summaries have no strong AI-writing signs', () => {
+  it('platform summaries and guides have no strong AI-writing signs', () => {
     for (const platform of platforms) {
       expect(hits(platform.profile?.summary ?? ''), platform.id).toEqual([]);
+      expect(hits(JSON.stringify(platform.guide ?? {})), platform.id).toEqual([]);
     }
   });
 });

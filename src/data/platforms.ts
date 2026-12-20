@@ -24,6 +24,20 @@ export interface PlatformProfile {
   checkedAt: string;
 }
 
+/** A longer evergreen "how it works" section for /platforms/<slug>. No rates; same sourcing rules as the profile. */
+export interface PlatformGuide {
+  title: string;
+  intro: string;
+  /** One entry per coin; `source` is the platform's own page about it. */
+  earn: { asset: string; text: string; source: string }[];
+  start: { title: string; steps: string[]; note: string; links: { text: string; href: string }[] };
+  more: { title: string; text: string };
+  /** Button under the page heading; it opens `referralUrl`. */
+  cta: { text: string; note: string };
+  /** Extra questions for the page's FAQ. Descriptions may contain HTML links. */
+  faq: { title: string; description: string }[];
+}
+
 export interface Platform {
   id: string;
   /** URL segment of /platforms/<slug> when it should differ from the id (Walt's id is telegram-wallet). */
@@ -44,6 +58,7 @@ export interface Platform {
   /** Tailwind classes for the platform avatar. */
   markClass: string;
   profile?: PlatformProfile;
+  guide?: PlatformGuide;
 }
 
 export const platformKindLabels: Record<PlatformKind, string> = {
