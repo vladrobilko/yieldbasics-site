@@ -1,0 +1,68 @@
+---
+import { Icon } from 'astro-icon/components';
+import type { PlatformGuide } from '~/data/platforms';
+import { assets } from '~/data/yields';
+
+export interface Props {
+  guide: PlatformGuide;
+}
+
+const { guide } = Astro.props;
+const earn = guide.earn.map((item) => ({ ...item, logo: assets.find((asset) => asset.symbol === item.asset)?.logo }));
+const linkClass = 'font-semibold text-emerald-700 hover:underline dark:text-emerald-400';
+---
+
+<section aria-labelledby="guide-heading" class="mt-12">
+  <h2 id="guide-heading" class="text-xl font-bold tracking-tight text-slate-950 dark:text-white">{guide.title}</h2>
+  <p class="mt-2 max-w-3xl text-base leading-7 text-slate-700 dark:text-slate-300">{guide.intro}</p>
+
+  <ul
+    class="mt-5 divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900"
+  >
+    {
+      earn.map((item) => (
+        <li class="flex flex-col gap-2 p-5 sm:flex-row sm:gap-6">
+          <h3 class="flex w-28 shrink-0 items-center gap-2.5 self-start text-base font-bold text-slate-950 dark:text-white">
+            {item.logo && <Icon name={item.logo} class="h-7 w-7 shrink-0 rounded-full" aria-hidden="true" />}
+            {item.asset}
+          </h3>
+          <p class="text-sm leading-6 text-slate-700 dark:text-slate-300">
+            {item.text}{' '}
+            <a
+              href={item.source}
+              target="_blank"
+              rel="nofollow noopener"
+              class={linkClass}
+              aria-label={`${item.asset} Earn terms (opens in a new tab)`}
+            >
+              Terms
+            </a>
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+
+  <div class="mt-8 grid gap-8 lg:grid-cols-2">
+    <div>
+      <h2 class="text-xl font-bold tracking-tight text-slate-950 dark:text-white">{guide.start.title}</h2>
+      <ol class="mt-3 list-decimal space-y-2 pl-5 text-base leading-7 text-slate-700 dark:text-slate-300">
+        {guide.start.steps.map((step) => <li>{step}</li>)}
+      </ol>
+      <p class="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-400">{guide.start.note}</p>
+      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        {
+          guide.start.links.map((link) => (
+            <a href={link.href} target="_blank" rel="nofollow noopener" class={linkClass}>
+              {link.text} <Icon name="tabler:external-link" class="inline h-3.5 w-3.5" />
+            </a>
+          ))
+        }
+      </p>
+    </div>
+    <div>
+      <h2 class="text-xl font-bold tracking-tight text-slate-950 dark:text-white">{guide.more.title}</h2>
+      <p class="mt-3 text-base leading-7 text-slate-700 dark:text-slate-300">{guide.more.text}</p>
+    </div>
+  </div>
+</section>

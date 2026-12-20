@@ -4,6 +4,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import Breadcrumbs from '~/components/common/Breadcrumbs.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import RateTableRow from '~/components/ui/RateTableRow.astro';
+import PlatformGuide from '~/components/widgets/PlatformGuide.astro';
 import TableHelp from '~/components/widgets/TableHelp.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
 import { platformKindLabels, platforms, platformSlug, type Platform } from '~/data/platforms';
@@ -57,7 +58,8 @@ const manual = rows.some((row) => row.source === 'manual');
 const profile = platform.profile;
 const kindLabel = platformKindLabels[platform.kind];
 
-const faq = platformFaq({
+const guide = platform.guide;
+const rateFaq = platformFaq({
   name: platform.name,
   summary,
   coins,
@@ -67,6 +69,8 @@ const faq = platformFaq({
   hasFixed: fixed.length > 0,
   proofOfReserves: profile?.proofOfReserves,
 });
+
+const faq = [...(guide?.faq ?? []), ...rateFaq];
 
 const metadata = {
   title: platformPageTitle(platform.name),
@@ -155,6 +159,22 @@ const sections = [
           )
         }
         <p class="mt-2 max-w-3xl text-base text-slate-600 dark:text-slate-400">{intro}</p>
+        {
+          guide && (
+            <div class="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+              <a
+                href={platform.referralUrl}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                class="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg bg-emerald-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-emerald-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/50 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900"
+              >
+                {guide.cta.text}
+                <Icon name="tabler:external-link" class="h-4 w-4" />
+              </a>
+              <p class="text-xs leading-5 text-slate-500 dark:text-slate-400">{guide.cta.note}</p>
+            </div>
+          )
+        }
       </div>
     </header>
 
@@ -192,6 +212,8 @@ const sections = [
         </section>
       )
     }
+
+    {guide && <PlatformGuide guide={guide} />}
 
     {
       profile && (

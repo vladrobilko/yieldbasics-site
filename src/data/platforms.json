@@ -322,15 +322,23 @@
     "mark": "W",
     "markClass": "bg-[#2AABEE] text-white",
     "profile": {
-      "summary": "Walt is a crypto app inside Telegram, called Wallet in Telegram until September 2026. It is run by TG Wallet Inc., registered in Panama, and the standard account is custodial: Walt holds the keys and can help you recover the account. Walt says it operates from a jurisdiction that doesn't require authorisation or give statutory consumer protection, and it isn't available in the US or the UK. Its earn rates are shown only inside the app, so we check them by hand.",
+      "summary": "Walt is a crypto wallet and trading app that started inside Telegram, where it was called Wallet until September 2026. It is run by TG Wallet Inc., registered in Panama. The standard account is custodial: Walt holds the keys and can help you recover the account. Walt says it operates from a jurisdiction that doesn't require authorisation or give statutory consumer protection. Its earn rates are shown only to signed-in users, so we check them by hand.",
       "facts": [
         {
           "label": "Operator",
           "value": "TG Wallet Inc. (Panama)"
         },
         {
+          "label": "Apps",
+          "value": "Telegram, Android (since November 2026) and iPhone (since December 2026)"
+        },
+        {
           "label": "Custody",
           "value": "Custodial by default; an optional self-custody DeFi account"
+        },
+        {
+          "label": "Not available in",
+          "value": "The US, the UK, most EU countries and others"
         },
         {
           "label": "Formerly",
@@ -343,6 +351,18 @@
           "url": "https://walt.io/"
         },
         {
+          "title": "Walt is now on iOS",
+          "url": "https://walt.io/news/walt-is-now-on-i-os"
+        },
+        {
+          "title": "Walt mobile app",
+          "url": "https://help.walt.io/article/1158-walt-mobile-app"
+        },
+        {
+          "title": "Country list",
+          "url": "https://help.walt.io/article/1080-welcome-to-walt"
+        },
+        {
           "title": "Walt risk warning",
           "url": "https://walt.io/docs/walt_risk_warning_en"
         },
@@ -351,7 +371,75 @@
           "url": "https://crypto.news/wallet-in-telegram-rebrands-as-walt/"
         }
       ],
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-12-20"
+    },
+    "guide": {
+      "title": "Earning on Walt, coin by coin",
+      "intro": "You pick a coin in the Earn tab, deposit, and rewards are added to your balance. Nothing is locked for a fixed term. The bonus rates on USDT, ETH and TRX are for people using that Earn product for the first time, and only on a limited amount. They have their own table further down; everyone else gets the flexible rate.",
+      "earn": [
+        {
+          "asset": "USDT",
+          "text": "Called Dollars in the app. Your USDT is converted to USDe, a synthetic dollar from Ethena, so you also take the risk of USDe losing its peg. The bonus lasts while Walt's prize pool does.",
+          "source": "https://help.walt.io/article/706-dollar-earn"
+        },
+        {
+          "asset": "GRAM",
+          "text": "Liquid staking through Tonstakers, held in the self-custody DeFi account. There is no bonus and no maximum. You pay a small network fee each way, and a withdrawal is instant or takes up to 18 hours.",
+          "source": "https://help.walt.io/article/257-ton-staking"
+        },
+        {
+          "asset": "TRX",
+          "text": "TRON staking with a bonus for your first 60 days. Withdrawals are usually instant, but Walt says some can take up to 16 days.",
+          "source": "https://help.walt.io/article/779-trx-earn"
+        },
+        {
+          "asset": "ETH",
+          "text": "Liquid staking through ether.fi with a bonus for your first 30 days. Withdrawals go to your Walt balance instantly.",
+          "source": "https://help.walt.io/article/1028-eth-earn"
+        },
+        {
+          "asset": "SOL",
+          "text": "Staking through Jito. The first-deposit bonus closed to new users in November 2026. Withdrawals go to your Walt balance instantly.",
+          "source": "https://help.walt.io/article/1015-sol-earn"
+        }
+      ],
+      "start": {
+        "title": "How to start, with or without the app",
+        "steps": [
+          "Open Walt in Telegram with the button on this page and create an account. Walt asks you to verify your identity before most Earn deposits.",
+          "If you want the app, install it on your iPhone or Android phone and choose \"Continue with Telegram\". You get the same account and balance in both.",
+          "Open the Earn tab, pick a coin and read the limit on the bonus rate before you deposit."
+        ],
+        "note": "An account made with Apple, Google or email works only in the mobile app and can't be opened in Telegram.",
+        "links": [
+          {
+            "text": "iPhone app",
+            "href": "https://apps.apple.com/app/id6800710544"
+          },
+          {
+            "text": "Android app",
+            "href": "https://play.google.com/store/apps/details?id=io.walt.app"
+          }
+        ]
+      },
+      "more": {
+        "title": "What else is in Walt",
+        "text": "You can buy and trade more than 200 coins, tokenized US stocks and ETFs, and perpetual futures. Tokenized stocks follow the share price without making you a shareholder, and futures can lose your whole deposit. The self-custody DeFi account, transfers to Telegram contacts and friend invites work only in Telegram."
+      },
+      "cta": {
+        "text": "Open Walt in Telegram",
+        "note": "Referral link: we may earn a commission. It works only through Telegram."
+      },
+      "faq": [
+        {
+          "title": "Does Walt have an iPhone app?",
+          "description": "Yes. Walt has been in the App Store since December 2026 and on Google Play since November 2026. It needs iOS 16 or Android 8.0, or newer. If you already use Walt in Telegram, sign in with Telegram to see the same account."
+        },
+        {
+          "title": "Which countries is Walt not available in?",
+          "description": "The US, the UK, most EU countries and a number of others. Walt keeps the <a href=\"https://help.walt.io/article/1080-welcome-to-walt\" rel=\"nofollow noopener\" target=\"_blank\">full list</a> in its help center. Check it before you sign up, because it covers both citizens and residents."
+        }
+      ]
     }
   },
   {
