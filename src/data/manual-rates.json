@@ -45,11 +45,11 @@
         },
         {
           "min": 200,
-          "max": null,
-          "rate": 3
+          "max": 500000,
+          "rate": 2.7
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -60,8 +60,8 @@
       "type": "APR",
       "audience": "new-user",
       "maxAmount": 200,
-      "note": "Then 3% APR",
-      "verifiedAt": "2026-12-05"
+      "note": "Then 2.7% APR",
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -82,7 +82,7 @@
           "rate": 3
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -104,7 +104,7 @@
         }
       ],
       "note": "Limited-time rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -113,7 +113,7 @@
       "termDays": 30,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -122,7 +122,7 @@
       "asset": "BTC",
       "termDays": 60,
       "rate": 3,
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -143,7 +143,7 @@
           "rate": 2
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -152,16 +152,7 @@
       "termDays": 7,
       "rate": 2.3,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
-    },
-    {
-      "platformId": "weex",
-      "asset": "ETH",
-      "product": "Earn",
-      "termDays": 14,
-      "rate": 2.5,
-      "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -170,7 +161,7 @@
       "termDays": 30,
       "rate": 3,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -191,7 +182,7 @@
           "rate": 4
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -200,25 +191,16 @@
       "termDays": 7,
       "rate": 4.2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
-    },
-    {
-      "platformId": "weex",
-      "asset": "SOL",
-      "product": "Earn",
-      "termDays": 14,
-      "rate": 4.5,
-      "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
       "asset": "SOL",
       "product": "Earn",
       "termDays": 30,
-      "rate": 5,
+      "rate": 4.8,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -239,7 +221,7 @@
           "rate": 2
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -248,7 +230,7 @@
       "termDays": 0,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -257,7 +239,7 @@
       "termDays": 0,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -266,7 +248,7 @@
       "termDays": 0,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-11-02"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -287,7 +269,7 @@
           "rate": 0.5
         }
       ],
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -296,7 +278,7 @@
       "termDays": 0,
       "rate": 0.5,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -305,7 +287,7 @@
       "termDays": 30,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -314,7 +296,7 @@
       "asset": "SUI",
       "termDays": 0,
       "rate": 0.8,
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -323,7 +305,7 @@
       "asset": "NEAR",
       "termDays": 0,
       "rate": 0.3,
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -332,7 +314,7 @@
       "asset": "BNB",
       "termDays": 0,
       "rate": 0.25,
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "weex",
@@ -341,7 +323,7 @@
       "asset": "BNB",
       "termDays": 30,
       "rate": 0.35,
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
@@ -351,7 +333,7 @@
       "rate": 4.13,
       "type": "APY",
       "note": "Walt Dollars balance, held as Ethena USDe",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
@@ -363,37 +345,37 @@
       "audience": "new-user",
       "maxAmount": 100,
       "note": "While the bonus pool lasts, then the regular rate",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "ETH",
       "product": "Earn",
       "termDays": 0,
-      "rate": 3.07,
+      "rate": 2.34,
       "type": "APY",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "ETH",
       "product": "Earn",
       "termDays": 0,
-      "rate": 5.13,
+      "rate": 4.38,
       "type": "APY",
       "audience": "new-user",
       "maxAmount": 4.2,
       "note": "For 30 days, then the regular rate",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "SOL",
       "product": "Earn",
       "termDays": 0,
-      "rate": 4.87,
+      "rate": 4.85,
       "type": "APY",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
@@ -402,7 +384,7 @@
       "termDays": 0,
       "rate": 3.38,
       "type": "APY",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
@@ -414,16 +396,16 @@
       "audience": "new-user",
       "maxAmount": 2500,
       "note": "For 60 days, then the regular rate",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "telegram-wallet",
       "asset": "GRAM",
       "product": "Earn",
       "termDays": 0,
-      "rate": 13.12,
+      "rate": 13.19,
       "type": "APY",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
@@ -434,7 +416,7 @@
       "type": "APR",
       "audience": "new-user",
       "note": "Bybit Earn new users only",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
@@ -443,16 +425,16 @@
       "termDays": 7,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
       "asset": "USDT",
       "product": "Fixed Rate Loan",
       "termDays": 60,
-      "rate": 5.97,
+      "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
@@ -461,16 +443,16 @@
       "termDays": 90,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
       "asset": "USDT",
       "product": "Fixed Rate Loan",
       "termDays": 180,
-      "rate": 5.99,
+      "rate": 3.85,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
@@ -479,7 +461,7 @@
       "termDays": 7,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "bybit",
@@ -488,29 +470,83 @@
       "termDays": 90,
       "rate": 2,
       "type": "APR",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "USDT",
+      "product": "Fixed Rate Loan",
+      "termDays": 7,
+      "rate": 2.81,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "USDT",
+      "product": "Fixed Rate Loan",
+      "termDays": 30,
+      "rate": 3.1,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "SOL",
+      "product": "Fixed Rate Loan",
+      "termDays": 7,
+      "rate": 1.35,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "SOL",
+      "product": "Fixed Rate Loan",
+      "termDays": 30,
+      "rate": 1.35,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "BTC",
+      "product": "Fixed Savings",
+      "termDays": 30,
+      "rate": 0.2,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "bybit",
+      "asset": "XAUT",
+      "product": "Fixed Savings",
+      "termDays": 90,
+      "rate": 2.83,
+      "type": "APR",
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "gate",
       "asset": "USDT",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 6.71,
+      "rate": 6.48,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 500,
-          "rate": 6.71
+          "rate": 6.48
         },
         {
           "min": 500,
           "max": null,
-          "rate": 1.71
+          "rate": 1.48
         }
       ],
       "note": "5% bonus paid in GT",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "gate",
@@ -532,29 +568,29 @@
         }
       ],
       "note": "5% bonus paid in GT",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "gate",
       "asset": "ETH",
       "product": "Simple Earn",
       "termDays": 0,
-      "rate": 6.94,
+      "rate": 6.72,
       "type": "APR",
       "tiers": [
         {
           "min": 0,
           "max": 0.2,
-          "rate": 6.94
+          "rate": 6.72
         },
         {
           "min": 0.2,
           "max": null,
-          "rate": 1.94
+          "rate": 1.72
         }
       ],
       "note": "5% bonus paid in GT",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "okx",
@@ -566,7 +602,7 @@
       "audience": "new-user",
       "maxAmount": 500,
       "note": "For 180 days, then the regular rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "okx",
@@ -578,7 +614,7 @@
       "audience": "new-user",
       "maxAmount": 500,
       "note": "For 180 days, then the regular rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "okx",
@@ -590,7 +626,7 @@
       "audience": "new-user",
       "maxAmount": 0.01,
       "note": "For 180 days, then the regular rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "okx",
@@ -602,7 +638,7 @@
       "audience": "new-user",
       "maxAmount": 0.2,
       "note": "For 180 days, then the regular rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
     },
     {
       "platformId": "okx",
@@ -614,7 +650,19 @@
       "audience": "new-user",
       "maxAmount": 0.1,
       "note": "For 90 days, then the regular rate",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "platformId": "binance",
+      "asset": "USDT",
+      "product": "Simple Earn",
+      "termDays": 7,
+      "rate": 35,
+      "type": "APR",
+      "audience": "new-user",
+      "maxAmount": 200,
+      "note": "Bonus on top of the flexible rate, for 7 days. New verified accounts, until Jan 31, 2027",
+      "verifiedAt": "2026-12-27"
     }
   ]
 }
